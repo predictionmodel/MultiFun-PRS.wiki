@@ -1,13 +1,13 @@
 Welcome to the MultiFun-PRS wiki!
 
 # Overview of MultiFun and MultiFun-PRS
-The MultiFun-PRS software can perform several tasks:
-1. Computing prior causal probabilities based on leveraging multi-omics summary statistics and large functional annotations, using MultiFun.
-2. Functionally-informed fine mapping using SuSiE, identifying potential causal variants.
-3. Leveraging fine mapping and summary statistics to improve polygenic risk scores (PRS) within and across ancestries, using MultiFun-PRS. 
-4. In addition, the MultiFun provides the proportion of each omics contribution to the potential causal variants of the interested phenotype.
+The MultiFun-PRS software supports the following key functionalities:
+1. **Estimation of prior causal probabilities** by integrating multi-omics summary statistics with large-scale functional annotation data through the MultiFun framework.
+2. **Functionally informed fine-mapping** using SuSiE to identify potential causal variants.
+3. **Construction of polygenic risk scores (PRS)** within and across ancestries by leveraging fine-mapping results and summary statistics via MultiFun-PRS.
+4. **Quantification of omics-specific contributions**, where MultiFun additionally provides the relative contribution of each omics layer to the set of potential causal variants for the phenotype of interest.
 
-You can find detailed instructions for each of these tasks on the relevant wiki page (using the menu on the right hand side). 
+Detailed instructions for each task can be found on the corresponding wiki pages, accessible via the navigation menu on the right-hand side.
 
 
 Here's a general overview of the MultiFun-PRS workflow:
